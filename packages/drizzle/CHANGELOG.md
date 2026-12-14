@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2
+
+### Patch Changes
+
+- [`0ba005e68b87b4fda4e4db70158329f1e7bc19c8`](https://github.com/capawesome-team/capacitor-sqlite-drivers/commit/0ba005e68b87b4fda4e4db70158329f1e7bc19c8) ([#8](https://github.com/capawesome-team/capacitor-sqlite-drivers/pull/8)): feat: support `@capawesome-team/capacitor-sqlite` v0.6.x
+
 ## 0.1.1
 
 ### Patch Changes
